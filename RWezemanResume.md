@@ -28,3 +28,19 @@ Seattle, WA. 98121
 * Provided technical support and maintenance for Delphi system Sales and Catering, including repair, database management and auditing.
 * Programmed statistical reports as requested from database; implemented a data entry standardization program for the Delphi system to save time and money and comply with corporate standards.
 
+**Sales Administrative Assistant**, W New Orleans Hotel  
+2001-2002, New Orleans, Louisiana
+* Served on the Public Relations Committee, created newspaper ads, supervised and reviewed proofs of marketing materials.
+* Planned various events such as fashion shows and special event brunches.
+* Interviewed and trained new administrative staff.
+* Managed, wrote and proofread sales contracts.  
+
+**Legal Assistant / Business Manager**, Murov & Ward, LLC  
+2000-2001, New Orleans, Louisiana
+* Prepared legal packets for the firm's immigration law cases, including research at university law libraries, writing and proofreading case materials.
+* Advocated for clients at the Immigration and Naturalization Service office.
+* Provided technical support of computer system (Mac) including troubleshooting, backup and maintenance.
+* Managed the firm's budget and accounts paysble.
+
+**Executive Assistant**  
+1998-2000, Chicago, Illinois
