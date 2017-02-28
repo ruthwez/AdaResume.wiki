@@ -48,11 +48,11 @@ Seattle, WA. 98121
 * Performed business research via library and Internet, created and maintained knowledge databases.
 * Managed complex schedules and travel arrangements, meeting and event planning for the firm's Partners and Associate Partners.
 
-##Education/Certifications  
+##_Education/Certifications_  
 * University of Illinois, History of Art and Architecture
 * Seattle Central College, Certificate in Federal Grant Writing  
 
-##Further Job Experience
+##_Further Job Experience_
 **Counter Manager / Beauty Advisor**, Nordstrom Seattle and Macy's West  
 Bellingham, 2008-2009, Seattle and Bellingham, Washington  
 **Hairstylist / Salon Assistant**, Regis Salon and U.b.u. Color Salon  
