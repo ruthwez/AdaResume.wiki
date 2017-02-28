@@ -44,3 +44,12 @@ Seattle, WA. 98121
 
 **Executive Assistant**  
 1998-2000, Chicago, Illinois
+* Supervised a team of three Executive Assistants, responsible for attendance and performance issues, delegation of workload and scheduling desk coverage.
+* Performed business research via library and Internet, created and maintained knowledge databases.
+* Managed complex schedules and travel arrangements, meeting and event planning for the firm's Partners and Associate Partners.
+
+##*Education/Certifications  
+* University of Illinois, History of Art and Architecture
+* Seattle Central College, Certificate in Federal Grant Writing  
+
+##Further Job Experience
