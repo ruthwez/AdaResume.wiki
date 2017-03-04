@@ -24,7 +24,7 @@ Seattle, WA. 98121
 **Sales System Analyst**, W New Orleans Hotel  
 2002-2005, New Orleans, Louisiana
 * Calculated, distributed and tracked sales team goals and bonuses, tracked and reported productivity to team, Executive Committee and corporate office.
-* Forecasted hotel occupancy and revenue on a 90 day, 30 day and corporate office.
+* Forecasted hotel occupancy and revenue on a 90 day, 30 day and 10 day regular schedule.  
 * Provided technical support and maintenance for Delphi system Sales and Catering, including repair, database management and auditing.
 * Programmed statistical reports as requested from database; implemented a data entry standardization program for the Delphi system to save time and money and comply with corporate standards.
 
