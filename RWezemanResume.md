@@ -40,7 +40,7 @@ Seattle, WA. 98121
 * Prepared legal packets for the firm's immigration law cases, including research at university law libraries, writing and proofreading case materials.
 * Advocated for clients at the Immigration and Naturalization Service office.
 * Provided technical support of computer system (Mac) including troubleshooting, backup and maintenance.
-* Managed the firm's budget and accounts paysble.
+* Managed the firm's budget and accounts payable.  
 
 **Executive Assistant**  
 1998-2000, Chicago, Illinois
